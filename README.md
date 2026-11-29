@@ -1,10 +1,15 @@
 # Alfredo Martín Gil, MD
 
-**Clinical AI & Healthcare Implementation Physician**
+**Physician | Clinical AI Evaluation & Safety**
 
-Physician working at the intersection of clinical workflows, auditable AI prototypes, patient-safety boundaries, human oversight, evaluation, and healthcare implementation.
+Based in San Juan, Argentina. Open to remote opportunities with Canadian healthcare teams.
+I bring prehospital emergency and haemodialysis experience and postgraduate training in healthcare AI to clinical AI evaluation, governance, and clinical informatics.
 
-My selected portfolio combines one applied research prototype, one conceptual safety architecture, one clinical-operational foundation, and two reproducible implementation case studies. Together, they show how I move from a real workflow problem to a bounded technical exploration, an auditable implementation, and a research agenda.
+## Selected technical evidence
+
+- **Clinical AI evaluation and safety.** In 4 of 8 authored synthetic pairs, rephrasing the same prehospital scenario removed all lexical matches and changed the prototype’s internal band. [Reproducible wording evaluation](https://github.com/Alfredo-Martin-Gil/clinical-nlp-triage-open-source/blob/main/docs/synthetic_rephrasing_evaluation_v0.1.md) · [Automated benchmark checks](https://github.com/Alfredo-Martin-Gil/clinical-nlp-triage-open-source/pull/10)
+- **Clinical informatics.** A reproducible workflow converts synthetic encounters to FHIR R4-shaped resources and a 30-day readmission table, with data-quality checks. [EHR–FHIR readmissions workflow](https://github.com/Alfredo-Martin-Gil/ehr-fhir-readmissions#reproduce-locally)
+- **ML methodology audit.** A re-analysis of cardiovascular datasets isolates the test set before preprocessing and resampling. [Methodology and reproducible holdout](https://github.com/Alfredo-Martin-Gil/TFM_Cardiovascular_AI#what-was-repaired)
 
 ## Portfolio at a glance
 
@@ -96,7 +101,7 @@ This sequence supports implementation work without turning a prototype or concep
 
 ## Current professional development
 
-- **Procesos de decisión organizacional con modelos analíticos y ciencia de datos** — postgraduate course, Facultad de Ciencias Exactas, Físicas y Naturales, Universidad Nacional de San Juan, Argentina (August–September 2026; 50 hours; in progress).
+- **Procesos de decisión organizacional con modelos analíticos y ciencia de datos** — postgraduate course, Facultad de Ciencias Exactas, Físicas y Naturales, Universidad Nacional de San Juan, Argentina (August–September 2026; 50 hours).
 - The course covers descriptive, predictive, and prescriptive analytics; exploratory data analysis and visualisation; machine learning and model validation; optimisation and simulation; decision-support systems; and data/model governance.
 - This is a postgraduate course offered within the Doctorado en Ciencias de la Informática academic programme; it is not represented here as doctoral enrolment.
 
