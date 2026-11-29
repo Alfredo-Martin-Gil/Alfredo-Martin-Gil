@@ -1,10 +1,15 @@
 # Alfredo Martín Gil, MD
 
-**Physician focused on clinical AI evaluation, patient safety and governance**
+**Physician | Clinical AI Evaluation & Safety**
 
-Based in San Juan, Argentina. Open to remote collaboration with Canadian healthcare technology teams. I draw on experience in prehospital emergency care and dialysis to evaluate how AI systems can fail in clinical workflows and how teams can make those failures visible.
+Based in San Juan, Argentina. Open to remote opportunities with Canadian healthcare teams.
+I bring prehospital emergency and haemodialysis experience and postgraduate training in healthcare AI to clinical AI evaluation, governance, and clinical informatics.
 
-**Start with the [synthetic triage benchmark and error analysis](https://github.com/Alfredo-Martin-Gil/clinical-nlp-triage-open-source/blob/8381a93896b1175ffbe1a85b2fa82d6454396d4d/docs/synthetic_baseline_evaluation_v0.1.md).** In 38 of 84 synthetic cases labelled high, the prototype detected no configured lexical signal. I use this case to explain why the output messaging was changed to prevent false reassurance while the benchmark results remained visible.
+## Selected technical evidence
+
+- **Clinical AI evaluation and safety.** In 4 of 8 authored synthetic pairs, rephrasing the same prehospital scenario removed all lexical matches and changed the prototype’s internal band. [Reproducible wording evaluation](https://github.com/Alfredo-Martin-Gil/clinical-nlp-triage-open-source/blob/main/docs/synthetic_rephrasing_evaluation_v0.1.md) · [Automated benchmark checks](https://github.com/Alfredo-Martin-Gil/clinical-nlp-triage-open-source/pull/10)
+- **Clinical informatics.** A reproducible workflow converts synthetic encounters to FHIR R4-shaped resources and a 30-day readmission table, with data-quality checks. [EHR–FHIR readmissions workflow](https://github.com/Alfredo-Martin-Gil/ehr-fhir-readmissions#reproduce-locally)
+- **ML methodology audit.** A re-analysis of cardiovascular datasets isolates the test set before preprocessing and resampling. [Methodology and reproducible holdout](https://github.com/Alfredo-Martin-Gil/TFM_Cardiovascular_AI#what-was-repaired)
 
 ## Portfolio at a glance
 
@@ -96,7 +101,7 @@ This sequence supports implementation work without turning a prototype or concep
 
 ## Current professional development
 
-- **Procesos de decisión organizacional con modelos analíticos y ciencia de datos** — postgraduate course, Facultad de Ciencias Exactas, Físicas y Naturales, Universidad Nacional de San Juan, Argentina (August–September 2026; 50 hours; in progress).
+- **Procesos de decisión organizacional con modelos analíticos y ciencia de datos** — postgraduate course, Facultad de Ciencias Exactas, Físicas y Naturales, Universidad Nacional de San Juan, Argentina (August–September 2026; 50 hours).
 - The course covers descriptive, predictive, and prescriptive analytics; exploratory data analysis and visualisation; machine learning and model validation; optimisation and simulation; decision-support systems; and data/model governance.
 - This is a postgraduate course offered within the Doctorado en Ciencias de la Informática academic programme; it is not represented here as doctoral enrolment.
 
