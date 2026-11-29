@@ -4,7 +4,7 @@
 
 **Physician | Clinical AI Evaluation & Safety**  
 San Juan, Argentina · Open to remote collaboration with Canadian healthcare technology teams  
-[Email](mailto:alfredomartinmedico@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alfredo-martin-gil-4189a12b7/) · [GitHub](https://github.com/Alfredo-Martin-Gil)
+[Email](mailto:alfredomartinmedico@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alfredo-martin-gil-healthcare-ai/) · [GitHub](https://github.com/Alfredo-Martin-Gil)
 
 ### Professional focus
 

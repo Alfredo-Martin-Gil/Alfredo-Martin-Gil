@@ -125,7 +125,7 @@ The [evidence inventory](EVIDENCE_INVENTORY.md) links the current integration co
 ## Connect
 
 - Email: [alfredomartinmedico@gmail.com](mailto:alfredomartinmedico@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/alfredo-martin-gil-4189a12b7/)
+- [LinkedIn](https://www.linkedin.com/in/alfredo-martin-gil-healthcare-ai/)
 - [GitHub repositories](https://github.com/Alfredo-Martin-Gil?tab=repositories)
 
 ---
